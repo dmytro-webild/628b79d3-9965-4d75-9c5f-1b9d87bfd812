@@ -58,7 +58,7 @@ export default function LandingPage() {
       description="Jouw vertrouwde supermarkt in Houthalen voor dagelijks vers brood, groenten, fruit en authentieke oosterse smaken."
       leftCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/beatiful-pensive-girl-glasses-is-buying-fresh-carrots-local-farmer-s-market_613910-5522.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beatiful-pensive-girl-glasses-is-buying-fresh-carrots-local-farmer-s-market_613910-5522.jpg?_wi=1",
           imageAlt: "fresh grocery produce market",
         },
         {
@@ -315,7 +315,7 @@ export default function LandingPage() {
           button: {
             text: "Bezoek ons",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/beatiful-pensive-girl-glasses-is-buying-fresh-carrots-local-farmer-s-market_613910-5522.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beatiful-pensive-girl-glasses-is-buying-fresh-carrots-local-farmer-s-market_613910-5522.jpg?_wi=2",
           imageAlt: "turkish baklava sweets box",
         },
       ]}
