@@ -50,7 +50,7 @@ export default function LandingPage() {
       title="Welkom bij Mazar Supermarkt"
       description="Jouw vertrouwde supermarkt in Houthalen voor dagelijks vers brood, groenten, fruit en authentieke oosterse smaken."
       leftCarouselItems={[
-        { imageSrc: "http://img.b2bpic.net/free-photo/autumnal-arrangement-fresh-vegetables_23-2148647893.jpg", imageAlt: "fresh organic vegetables and fruits"},
+        { imageSrc: "http://img.b2bpic.net/free-photo/autumnal-arrangement-fresh-vegetables_23-2148647893.jpg?_wi=1", imageAlt: "fresh organic vegetables and fruits"},
         { imageSrc: "http://img.b2bpic.net/free-photo/sliced-bun-cutting-board_23-2148229097.jpg", imageAlt: "freshly baked traditional bread loaf"},
       ]}
       rightCarouselItems={[
@@ -141,7 +141,7 @@ export default function LandingPage() {
             "Bankbiljetten",            "Muntgeld",            "Veilig"],
           button: {
             text: "Bezoek ons"},
-          imageSrc: "http://img.b2bpic.net/free-photo/autumnal-arrangement-fresh-vegetables_23-2148647893.jpg"},
+          imageSrc: "http://img.b2bpic.net/free-photo/autumnal-arrangement-fresh-vegetables_23-2148647893.jpg?_wi=2"},
       ]}
       title="Betaalopties"
       description="Wij accepteren diverse betaalmethoden in onze winkel."
@@ -186,7 +186,7 @@ export default function LandingPage() {
         { id: "q2", title: "Welke producten bieden jullie aan?", content: "Wij bieden verse groenten, fruit, halal vlees en authentieke oosterse producten en dranken." },
         { id: "q3", title: "Waar kan ik parkeren?", content: "Er is voldoende parkeergelegenheid rondom Sint-Trudo Plein 1." },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/autumnal-arrangement-fresh-vegetables_23-2148647893.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/autumnal-arrangement-fresh-vegetables_23-2148647893.jpg?_wi=3"
       mediaAnimation="slide-up"
       title="Veelgestelde Vragen"
       description="Heb je een vraag over onze winkel of producten?"
