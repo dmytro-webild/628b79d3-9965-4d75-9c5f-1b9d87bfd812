@@ -10,8 +10,8 @@ import { Roboto } from "next/font/google";
 
 
 export const metadata: Metadata = {
-  title: 'Mazar Supermarkt Houthalen | Versheid & Authentieke Smaken',
-  description: 'Bezoek Mazar Supermarkt in Houthalen voor dagelijks vers brood, groenten, fruit en de lekkerste oosterse producten.',
+  title: "Mazar Supermarkt Houthalen | Versheid & Authentieke Smake",
+  description: "Bezoek Mazar Supermarkt in Houthalen voor dagelijks vers brood, groenten, fruit en de lekkerste oosterse producten.",
   openGraph: {
     "title": "Mazar Supermarkt Houthalen",
     "description": "Jouw vertrouwde buurtsupermarkt voor verse producten en oosterse lekkernijen.",
